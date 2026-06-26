@@ -1,0 +1,26 @@
+[
+  {
+    "id": "80dc07d0-121e-4583-8a79-7ee06d258e49",
+    "leadId": "f5d895f7-b279-4002-b770-a0b962478c49",
+    "content": "Emailed Sarah the portfolio link and suggested meeting on Thursday at 2 PM.",
+    "createdAt": "2026-06-25T11:11:43.297Z"
+  },
+  {
+    "id": "f742b978-94cd-4f91-bfe6-89de136de525",
+    "leadId": "f5d895f7-b279-4002-b770-a0b962478c49",
+    "content": "Sarah replied. Call is set. She is interested in our standard backend package.",
+    "createdAt": "2026-06-26T03:11:43.297Z"
+  },
+  {
+    "id": "0d799073-c0e7-4ebc-a949-6b462bfa1928",
+    "leadId": "edfbd9d3-5a25-47c9-9bc6-05eaf505663c",
+    "content": "Initial discovery call completed. Alex signed the project agreement for $12k!",
+    "createdAt": "2026-06-24T07:11:43.298Z"
+  },
+  {
+    "id": "b3b220b2-d8bd-420f-ae8c-6b80e1ea5883",
+    "leadId": "edfbd9d3-5a25-47c9-9bc6-05eaf505663c",
+    "content": "Setup Git repository and shared details with Alex's internal tech team.",
+    "createdAt": "2026-06-25T07:11:43.298Z"
+  }
+]

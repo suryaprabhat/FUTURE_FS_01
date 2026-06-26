@@ -1,0 +1,54 @@
+[
+  {
+    "id": "efe73d0b-6ffe-4ec8-ad61-308b972584cd",
+    "name": "Emma Watson",
+    "email": "emma@watsonmedia.co",
+    "phone": "+1 (555) 369-1215",
+    "company": "Watson Media",
+    "source": "Google Search",
+    "status": "New",
+    "value": 1800,
+    "message": "I saw your SEO services and wanted to talk about a potential audit for our brand website.",
+    "createdAt": "2026-06-26T06:41:43.297Z",
+    "updatedAt": "2026-06-26T06:41:43.297Z"
+  },
+  {
+    "id": "bb0c8f24-de3d-4cd6-86b4-b72a75723c00",
+    "name": "John Doe",
+    "email": "john@companya.com",
+    "phone": "+1 (555) 123-4567",
+    "company": "Company A",
+    "source": "Website Form",
+    "status": "New",
+    "value": 2500,
+    "message": "Hi there! We are looking for an agency to rebuild our corporate website and set up an e-commerce storefront. We would love to schedule a demo and get a price estimate.",
+    "createdAt": "2026-06-26T05:11:43.296Z",
+    "updatedAt": "2026-06-26T05:11:43.297Z"
+  },
+  {
+    "id": "f5d895f7-b279-4002-b770-a0b962478c49",
+    "name": "Sarah Jenkins",
+    "email": "sarah@designhouse.io",
+    "phone": "+1 (555) 987-6543",
+    "company": "DesignHouse",
+    "source": "LinkedIn",
+    "status": "Contacted",
+    "value": 4800,
+    "message": "Reaching out to see if you have capacity for custom API development next month.",
+    "createdAt": "2026-06-25T07:11:43.297Z",
+    "updatedAt": "2026-06-26T03:11:43.297Z"
+  },
+  {
+    "id": "edfbd9d3-5a25-47c9-9bc6-05eaf505663c",
+    "name": "Alex Rivera",
+    "email": "alex.rivera@techflow.dev",
+    "phone": "+1 (555) 246-8101",
+    "company": "TechFlow Solutions",
+    "source": "Referral",
+    "status": "Converted",
+    "value": 12000,
+    "message": "Recommended by Mark. Need a high-performance database setup built with Express and PostgreSQL.",
+    "createdAt": "2026-06-21T07:11:43.297Z",
+    "updatedAt": "2026-06-25T07:11:43.297Z"
+  }
+]
